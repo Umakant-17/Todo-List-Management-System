@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.edit-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f2f5;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.edit-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.edit-card h1 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.edit-subtitle {
+  text-align: center;
+  color: #777777;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.edit-form-group {
+  margin-bottom: 20px;
+}
+
+.edit-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.edit-form-group input,
+.edit-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.edit-form-group input:focus,
+.edit-form-group textarea:focus {
+  border-color: #ff9800;
+}
+
+.edit-form-group textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.update-btn,
+.back-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+}
+
+.update-btn {
+  background: #ff9800;
+  font-weight: bold;
+}
+
+.update-btn:hover {
+  background: #e68900;
+}
+
+.back-btn {
+  margin-top: 12px;
+  background: #333333;
+}
+
+.back-btn:hover {
+  background: #555555;
+}
